@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunshine T Academy | الشبكات — المحاضرتان 11 و12</title>
+<style>
+:root{--navy:#101b36;--blue:#246bfd;--cyan:#37c8d6;--gold:#ffbf47;--ink:#182238;--muted:#63708a;--paper:#f4f7fc;--line:#dce5f2;--white:#fff;--green:#138a68}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.85}
+.hero{background:radial-gradient(circle at 15% 10%,#244c9c 0,transparent 35%),linear-gradient(135deg,#101b36,#152c55 68%,#123f5a);color:white;padding:42px 20px 35px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #ffffff20;border-radius:50%;left:-70px;top:-90px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff05}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}.brand{display:flex;align-items:center;gap:14px;margin-bottom:22px;position:relative;z-index:1}
+.logo{width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,var(--gold),#fff0a7);color:var(--navy);display:grid;place-items:center;font-size:27px;font-weight:900;box-shadow:0 8px 28px #0003}
+.brand small{display:block;color:#b9d7ff;letter-spacing:1.3px;font-weight:700}.brand strong{font-size:20px}
+.hero h1{font-size:clamp(27px,4vw,43px);line-height:1.3;margin:0 0 12px;position:relative;z-index:1}
+.hero p{max-width:760px;color:#e0eaff;margin:0;position:relative;z-index:1}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;position:relative;z-index:1}.pill{padding:6px 12px;border:1px solid #ffffff3b;border-radius:999px;background:#ffffff12;font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 4px 18px #10244a0a}
+.navinner{max-width:1100px;margin:auto;display:flex;gap:8px;overflow:auto;padding:10px 18px}
+nav a{white-space:nowrap;text-decoration:none;color:#243657;padding:7px 12px;border-radius:9px;font-size:13px;font-weight:700}nav a:hover{background:#eaf1ff;color:var(--blue)}
+main{max-width:1100px;margin:25px auto;padding:0 18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:23px;margin:18px 0;box-shadow:0 8px 25px #1b31530a}
+.section-head{display:flex;align-items:center;gap:12px;margin:0 0 15px}.num{flex:none;width:42px;height:42px;border-radius:13px;background:#eaf1ff;color:var(--blue);display:grid;place-items:center;font-weight:900}
+h2{font-size:25px;color:var(--navy);margin:0}h3{font-size:18px;color:#1b3e75;margin:20px 0 8px}h4{margin:12px 0 5px;color:#253d63}
+.lead{font-size:17px;color:#41506b}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mini{border:1px solid var(--line);border-radius:14px;padding:15px;background:#fbfcff}
+.callout{border-right:4px solid var(--cyan);background:#eefbfc;padding:13px 16px;border-radius:10px;margin:13px 0}
+.warn{border-right-color:var(--gold);background:#fff8e8}.success{border-right-color:var(--green);background:#edfaf5}
+ul,ol{padding-right:23px}li{margin:5px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}th,td{border:1px solid var(--line);padding:10px;text-align:right;vertical-align:top}th{background:#edf3ff;color:#183b70}
+code,pre{font-family:Consolas,"Courier New",monospace;direction:ltr;text-align:left}pre{background:#101a2e;color:#dce9ff;padding:16px;border-radius:12px;overflow:auto;line-height:1.55;white-space:pre-wrap}
+.topology{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin:18px 0}
+.node{background:#f0f5ff;border:2px solid #8eb2f8;color:#183b70;border-radius:12px;padding:12px 15px;text-align:center;font-weight:700;min-width:125px}
+.link{font-size:22px;color:#4776cc;font-weight:900}
+.quiz-q{border:1px solid var(--line);padding:14px;border-radius:12px;margin:12px 0}.quiz-q button,.action{border:0;border-radius:9px;background:var(--blue);color:white;padding:8px 13px;font-weight:700;cursor:pointer;margin-top:7px}.answer{display:none;background:#edfaf5;border-radius:9px;padding:10px 12px;margin-top:8px}.answer.show{display:block}
+footer{background:#101b36;color:#d9e5ff;text-align:center;padding:28px 18px;margin-top:40px}footer strong{color:#fff}
+.small{font-size:13px;color:var(--muted)}.tag{display:inline-block;background:#eaf7f8;color:#126a76;padding:3px 9px;border-radius:7px;font-size:12px;font-weight:800}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.card{padding:17px}.hero{padding-top:30px}h2{font-size:22px}}
+@media print{body{background:white;font-size:12px}.hero{padding:20px;background:#101b36!important;print-color-adjust:exact}.card{box-shadow:none;break-inside:avoid;margin:10px 0;padding:14px}nav,.no-print,button{display:none!important}main{margin:10px auto}.answer{display:block!important}pre{white-space:pre-wrap}footer{margin-top:15px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <div class="brand"><div class="logo">ST</div><div><strong>Sunshine T Academy</strong><small>NETWORKING TRACK • LEARNING BY BUILDING</small></div></div>
+  <h1>منهج الشبكات — المحاضرتان 11 و12</h1>
+  <p>شرح تدريجي بعد VLANs وInter-VLAN Routing، مع أمثلة من بيئة شبكات صغيرة، وتطبيقات عملية آمنة داخل Packet Tracer أو معمل تدريبي مصرح به.</p>
+  <div class="meta"><span class="pill">المحاضرة 11: Spanning Tree Protocol (STP)</span><span class="pill">المحاضرة 12: EtherChannel</span><span class="pill">شرح + تطبيق + تقييم</span></div>
+ </div>
+</header>
+<nav class="no-print"><div class="navinner">
+<a href="#overview">نظرة عامة</a><a href="#l11">المحاضرة 11 — STP</a><a href="#lab11">تطبيق STP</a><a href="#l12">المحاضرة 12 — EtherChannel</a><a href="#lab12">تطبيق EtherChannel</a><a href="#quiz">اختبار</a><a href="#homework">الواجب</a>
+</div></nav>
+<main>
+<section class="card" id="overview">
+ <div class="section-head"><div class="num">✓</div><h2>قبل ما نبدأ: مكان المحاضرتين في الكورس</h2></div>
+ <p class="lead">المحاضرتان مبنيتان على أن الطالب فهم أساسيات السويتشات، VLANs، والربط بين الـ VLANs. الهدف هنا هو فهم كيفية منع مشاكل الطبقة الثانية وتحسين الاعتمادية بين السويتشات.</p>
+ <div class="grid">
+  <div class="mini"><h3>مخرجات التعلّم</h3><ul><li>تفسير سبب حدوث Layer 2 loops.</li><li>شرح فكرة STP وكيف يختار المسار النشط.</li><li>تمييز Root Bridge وRoot Port وDesignated Port.</li><li>شرح EtherChannel وفائدته.</li><li>مقارنة LACP بالتجميع اليدوي، وفهم شروط نجاح التجميع.</li></ul></div>
+  <div class="mini"><h3>المتطلبات والأدوات</h3><ul><li>جهاز كمبيوتر عليه Cisco Packet Tracer أو معمل شبكات تدريبي.</li><li>سويتشان على الأقل، وثلاثة سويتشات لتجربة STP بشكل أوضح.</li><li>كابلات افتراضية/روابط بين السويتشات.</li><li>دفتر لتسجيل النتائج قبل التغيير وبعده.</li></ul></div>
+ </div>
+ <div class="callout warn"><strong>قاعدة المعمل:</strong> نفّذ الأوامر على محاكاة أو أجهزة تملك تصريحًا لإدارتها. لا تغيّر إعدادات شبكة حقيقية أو شبكة مؤسسة من دون موافقة المسؤول.</div>
+</section>
+
+<section class="card" id="l11">
+ <div class="section-head"><div class="num">11</div><h2>المحاضرة 11: Spanning Tree Protocol (STP)</h2></div>
+ <p class="lead">إزاي نخلي عندنا روابط احتياطية بين السويتشات من غير ما نسمح بوجود Loop يوقف الشبكة؟</p>
+ <h3>1. المشكلة: Layer 2 Loop</h3>
+ <p>في شبكات Ethernet، ممكن نوصل السويتشات بأكثر من مسار لزيادة الاعتمادية. لكن لو فيه مسارات دائرية من غير آلية تحكم، قد تدور إطارات Broadcast وUnknown Unicast داخل الشبكة باستمرار. ده قد يؤدي إلى Broadcast Storm، وتغيّر مستمر في جدول عناوين MAC (MAC Flapping)، واستهلاك موارد الشبكة.</p>
+ <div class="topology"><div class="node">Switch A</div><div class="link">↔</div><div class="node">Switch B</div><div class="link">↔</div><div class="node">Switch C</div><div class="link">↖──────↙</div></div>
+ <p class="small">الرسم توضيحي لفكرة وجود مسار دائري؛ ليس مخطط توصيل نهائيًا.</p>
+ <h3>2. ما هو STP؟</h3>
+ <p><strong>Spanning Tree Protocol</strong> بروتوكول يعمل على الطبقة الثانية، ويساعد على منع الـ loops من خلال اختيار شكل منطقي خالٍ من الدوائر. الروابط الزائدة لا يلزم فصلها ماديًا؛ يمكن وضع بعض المنافذ في حالة لا تمرر بيانات المستخدم، لتظل الروابط الاحتياطية متاحة عند الحاجة حسب نوع STP والإعدادات.</p>
+ <div class="grid">
+  <div class="mini"><h4>الفكرة الأساسية</h4><p>وجود أكثر من مسار مادي لا يعني أن كل المسارات يجب أن تمرر الإطارات في الوقت نفسه. STP يحدد مسارات تمرير ويمنع المسارات التي قد تكوّن Loop.</p></div>
+  <div class="mini"><h4>مصطلحات مهمة</h4><p><strong>BPDU:</strong> رسائل يتبادلها السويتش لتشارك معلومات STP. <strong>Convergence:</strong> وصول الشبكة لحالة مستقرة بعد تغيير في التوبولوجي.</p></div>
+ </div>
+ <h3>3. اختيار Root Bridge</h3>
+ <p>كل شبكة STP تختار سويتشًا مرجعيًا يسمى <strong>Root Bridge</strong>. الاختيار يعتمد على أقل Bridge ID؛ والـ Bridge ID يتكوّن بصورة مبسطة من قيمة الأولوية (Priority) ومعرّف السويتش MAC Address. عند تساوي الأولوية، يُستخدم عنوان MAC لكسر التعادل.</p>
+ <div class="callout"><strong>قاعدة للحفظ:</strong> أقل Bridge ID يفوز بدور Root Bridge. لا تعتمد على اسم السويتش أو مكانه في الرسم.</div>
+ <h3>4. أدوار المنافذ الأساسية</h3>
+ <table><thead><tr><th>المصطلح</th><th>المعنى المبسّط</th><th>الفكرة</th></tr></thead><tbody>
+ <tr><td>Root Port (RP)</td><td>أفضل منفذ على سويتش غير Root للوصول إلى الـ Root Bridge.</td><td>لكل سويتش غير Root منفذ Root واحد في شجرة STP التقليدية.</td></tr>
+ <tr><td>Designated Port (DP)</td><td>المنفذ المختار لتمرير البيانات على قطاع الشبكة.</td><td>يكون هناك Designated Port لكل Segment.</td></tr>
+ <tr><td>Alternate / Blocking</td><td>منفذ لا يمرر بيانات المستخدم في الحالة الحالية لأنه مسار بديل.</td><td>يساعد على منع الـ Loop وقد يصبح نشطًا بعد تغير الشبكة.</td></tr>
+ </tbody></table>
+ <h3>5. حالات المنافذ — حسب إصدار STP</h3>
+ <p>في STP التقليدي 802.1D تُستخدم حالات مثل Blocking وListening وLearning وForwarding وDisabled. أما Rapid PVST+/RSTP فتستخدم حالات مبسطة مثل Discarding وLearning وForwarding. المهم أن تعرف أن المنفذ لا ينتقل بالضرورة فورًا إلى Forwarding في كل أنواع STP.</p>
+ <h3>6. أنواع STP التي قد تقابلها</h3>
+ <ul><li><strong>STP (802.1D):</strong> النسخة التقليدية، وتقاربها أبطأ نسبيًا.</li><li><strong>RSTP (802.1w):</strong> تقارب أسرع في حالات كثيرة.</li><li><strong>PVST+ / Rapid PVST+:</strong> تطبيقات Cisco تسمح بتشغيل شجرة منفصلة لكل VLAN.</li><li><strong>MST:</strong> يجمع VLANs في عدد أقل من مثيلات STP لتقليل التعقيد في الشبكات الكبيرة.</li></ul>
+ <h3>7. أوامر استكشاف الحالة — Cisco IOS</h3>
+ <pre>show spanning-tree
+show spanning-tree vlan 10
+show spanning-tree root
+show spanning-tree interface gigabitEthernet 0/1</pre>
+ <p>الأوامر السابقة للقراءة والتحقق. راقب اسم الـ Root Bridge، وأدوار المنافذ وحالاتها، ثم قارن النتائج بتوصيلات المعمل.</p>
+</section>
+
+<section class="card" id="lab11">
+ <div class="section-head"><div class="num">LAB</div><h2>التطبيق العملي للمحاضرة 11</h2></div>
+ <span class="tag">Packet Tracer / معمل مصرح به</span>
+ <h3>سيناريو المعمل</h3>
+ <p>أنشئ ثلاثة سويتشات (S1 وS2 وS3)، واربط كل سويتش بالاثنين الآخرين لتكوين مثلث. صِل جهاز كمبيوتر واحدًا بكل سويتش في VLAN تدريبية واحدة. اترك إعدادات STP الافتراضية في البداية.</p>
+ <ol><li>افتح عرض STP على كل سويتش باستخدام <code>show spanning-tree</code>.</li><li>سجّل أي سويتش تم اختياره Root Bridge، وسجّل حالة كل منفذ بين السويتشات.</li><li>تأكد أن أحد المسارات الزائدة لا يمرر بيانات المستخدم في الحالة الحالية.</li><li>غيّر قيمة Priority على سويتش واحد داخل المحاكاة فقط، ثم أعد فحص النتائج.</li><li>اكتب ماذا تغيّر ولماذا، ثم أعد الإعداد الأصلي بعد انتهاء التجربة.</li></ol>
+ <h3>أسئلة تحليلية</h3><ul><li>لماذا لم يسمح STP لكل الروابط في المثلث بالتمرير في الوقت نفسه؟</li><li>ما الفرق بين Root Port وDesignated Port؟</li><li>لماذا لا نختار Root Bridge عشوائيًا في شبكة إنتاجية؟</li></ul>
+ <div class="callout success"><strong>معيار النجاح:</strong> الطالب يشرح كيف يمنع STP الحلقة، ويحدد Root Bridge وأدوار المنافذ من المخرجات، ويستطيع تفسير سبب تغيّر الاختيار بعد تعديل Priority.</div>
+</section>
+
+<section class="card" id="l12">
+ <div class="section-head"><div class="num">12</div><h2>المحاضرة 12: EtherChannel</h2></div>
+ <p class="lead">بدل ما نتعامل مع عدة وصلات بين سويتشين كأنها وصلات منفصلة، إزاي نجمعها في وصلة منطقية واحدة؟</p>
+ <h3>1. تعريف EtherChannel</h3>
+ <p><strong>EtherChannel</strong> تقنية تجمع رابطين أو أكثر من روابط Ethernet المتوافقة بين جهازين في رابط منطقي واحد. الفوائد تشمل زيادة السعة الإجمالية، وتوفير مسار بديل عند تعطل أحد الروابط الأعضاء، وتبسيط تعامل STP مع مجموعة الروابط كوصلة منطقية واحدة.</p>
+ <div class="topology"><div class="node">Switch A</div><div class="link">⇉⇉</div><div class="node">Switch B</div><div class="link">⇒</div><div class="node">Port-Channel</div></div>
+ <h3>2. هل السرعة تتضاعف لكل اتصال؟</h3>
+ <p>ليس بالضرورة. EtherChannel يوزّع التدفقات اعتمادًا على خوارزمية hashing تستخدم حقولًا مثل عناوين MAC أو IP أو أرقام المنافذ حسب المنصة والإعداد. لذلك قد لا يستخدم تدفق واحد كل الروابط الأعضاء؛ أما عدة تدفقات فقد تتوزع بينها.</p>
+ <h3>3. طرق التفاوض والتكوين</h3>
+ <table><thead><tr><th>الطريقة</th><th>الوصف</th><th>ملاحظات</th></tr></thead><tbody>
+ <tr><td>LACP</td><td>بروتوكول معياري لتفاوض وتجميع الروابط (IEEE 802.1AX، المعروف تاريخيًا بـ 802.3ad).</td><td>وضعيّتا Active وPassive؛ Active يبدأ التفاوض.</td></tr>
+ <tr><td>PAgP</td><td>بروتوكول تفاوض خاص بـ Cisco.</td><td>قد يظهر في بيئات Cisco التقليدية.</td></tr>
+ <tr><td>Static / On</td><td>تجميع يدوي من دون تفاوض بروتوكولي.</td><td>يتطلب تطابقًا دقيقًا؛ الخطأ قد يسبب مشكلات اتصال أو Loop.</td></tr>
+ </tbody></table>
+ <h3>4. شروط نجاح التجميع</h3>
+ <ul><li>المنافذ الأعضاء تكون متوافقة في السرعة والـ Duplex والإعدادات المدعومة.</li><li>إعدادات Layer 2 متطابقة: Access أو Trunk، والـ VLAN المسموح بها، والـ Native VLAN عند استخدام Trunk.</li><li>يكون التجميع متوافقًا على الطرفين، ويُفضّل استخدام LACP عند توفره.</li><li>عدد الروابط وأنواعها ضمن الحدود التي يدعمها الجهاز والمنصة.</li></ul>
+ <div class="callout warn"><strong>خطأ شائع:</strong> تكوين Port-Channel على طرف، وترك الطرف الآخر بإعدادات مختلفة. راجع حالة المجموعة وأسباب رفض أي رابط بدل افتراض أن التجميع نجح.</div>
+ <h3>5. مثال تكوين LACP — Cisco IOS</h3>
+ <p>المثال التالي تعليمي، ويُطبّق على منافذ متوافقة داخل Packet Tracer أو معمل مصرح به. افترض أن المنفذين Gi0/1 وGi0/2 بين السويتشين، وأننا نريد Port-Channel 1 كـ Trunk.</p>
+ <pre>interface range gigabitEthernet 0/1 - 2
+ switchport mode trunk
+ channel-group 1 mode active
+ no shutdown
+!
+interface port-channel 1
+ switchport mode trunk
+ no shutdown</pre>
+ <p>نفّذ التكوين المكافئ على السويتش المقابل مع التأكد من توافق VLANs والإعدادات. تختلف صياغة بعض الأوامر حسب موديل السويتش وإصدار IOS.</p>
+ <h3>6. أوامر التحقق</h3>
+ <pre>show etherchannel summary
+show interfaces port-channel 1
+show interfaces trunk
+show lacp neighbor</pre>
+ <p>في مخرجات <code>show etherchannel summary</code>، ابحث عن Port-Channel النشط والروابط الأعضاء. في كثير من منصات Cisco، يشير الحرف <code>P</code> إلى أن المنفذ عضو في الـ Port-Channel؛ تحقّق من دليل المنصة لأن الرموز قد تختلف.</p>
+</section>
+
+<section class="card" id="lab12">
+ <div class="section-head"><div class="num">LAB</div><h2>التطبيق العملي للمحاضرة 12</h2></div>
+ <h3>الهدف</h3><p>إنشاء EtherChannel باستخدام LACP بين سويتشين، والتحقق من أن الرابط المنطقي يعمل كـ Trunk.</p>
+ <ol><li>أضف سويتشين واربط بينهما بمنفذين Ethernet متوافقين.</li><li>قبل التكوين، افحص حالة المنافذ وسجّلها.</li><li>كوّن LACP باستخدام <code>channel-group 1 mode active</code> على الطرفين.</li><li>اضبط الـ Port-Channel كـ Trunk إذا كان السيناريو يحتاج نقل أكثر من VLAN، وتأكد أن إعدادات الطرفين متطابقة.</li><li>استخدم <code>show etherchannel summary</code> و<code>show interfaces trunk</code> للتحقق.</li><li>في المحاكاة، عطّل رابطًا عضوًا واحدًا مؤقتًا ولاحظ هل تظل المجموعة تعمل عبر الرابط الآخر، ثم أعده إلى حالته الأصلية.</li></ol>
+ <h3>ورقة تسجيل النتائج</h3>
+ <table><thead><tr><th>التحقق</th><th>قبل EtherChannel</th><th>بعد EtherChannel</th></tr></thead><tbody><tr><td>عدد الروابط الفيزيائية</td><td>يُسجّل الطالب</td><td>يُسجّل الطالب</td></tr><tr><td>حالة Port-Channel</td><td>غير موجود</td><td>يُسجّل من المخرجات</td></tr><tr><td>حالة الروابط الأعضاء</td><td>يُسجّل الطالب</td><td>يُسجّل من المخرجات</td></tr><tr><td>الـ VLANs على الـ Trunk</td><td>حسب التكوين</td><td>يُتحقق من تطابق الطرفين</td></tr></tbody></table>
+ <div class="callout success"><strong>معيار النجاح:</strong> الطالب يشرح الفرق بين الرابط الفيزيائي والـ Port-Channel، ويكوّن LACP، ويتأكد من حالة المجموعة باستخدام أوامر show.</div>
+</section>
+
+<section class="card" id="quiz">
+ <div class="section-head"><div class="num">Q</div><h2>اختبار سريع — مع إظهار الإجابة</h2></div>
+ <p>جاوب الأول من غير ما تفتح الإجابة، وبعدها اضغط «إظهار الإجابة» للمراجعة.</p>
+ <div class="quiz-q"><strong>1) ما المشكلة الأساسية التي يساعد STP على منعها؟</strong><br><button onclick="toggleAnswer('a1')">إظهار الإجابة</button><div class="answer" id="a1">Layer 2 loops وما قد ينتج عنها من Broadcast Storm وعدم استقرار جدول MAC.</div></div>
+ <div class="quiz-q"><strong>2) كيف يُختار Root Bridge بصورة مبسطة؟</strong><br><button onclick="toggleAnswer('a2')">إظهار الإجابة</button><div class="answer" id="a2">بأقل Bridge ID؛ يبدأ الاختيار بالأولوية، وعند التساوي يُستخدم عنوان MAC لكسر التعادل.</div></div>
+ <div class="quiz-q"><strong>3) ما فائدة EtherChannel؟</strong><br><button onclick="toggleAnswer('a3')">إظهار الإجابة</button><div class="answer" id="a3">تجميع عدة روابط في رابط منطقي واحد لزيادة السعة الإجمالية والاعتمادية وتسهيل إدارة الرابط بواسطة STP.</div></div>
+ <div class="quiz-q"><strong>4) ما الفرق بين LACP Active وPassive؟</strong><br><button onclick="toggleAnswer('a4')">إظهار الإجابة</button><div class="answer" id="a4">Active يبدأ التفاوض، أما Passive فيستجيب للتفاوض. عادةً Active مع Active أو Passive يكوّن مجموعة، بينما Passive مع Passive لا يبدأ التفاوض.</div></div>
+ <div class="quiz-q"><strong>5) هل تدفق واحد سيستخدم دائمًا كامل سعة كل روابط EtherChannel؟ ولماذا؟</strong><br><button onclick="toggleAnswer('a5')">إظهار الإجابة</button><div class="answer" id="a5">لا. توزيع التدفقات يعتمد على hashing؛ وقد يمر تدفق واحد عبر رابط عضو واحد، بينما تتوزع تدفقات متعددة على روابط مختلفة.</div></div>
+</section>
+
+<section class="card" id="homework">
+ <div class="section-head"><div class="num">✎</div><h2>الواجب ومراجعة المدرّس</h2></div>
+ <h3>واجب الطالب</h3>
+ <ol><li>ارسم شبكة من ثلاثة سويتشات بها حلقة، وحدد المسار الذي يمكن أن يمنعه STP من تمرير البيانات.</li><li>اكتب تعريفًا لكل من Root Bridge وRoot Port وDesignated Port.</li><li>قارن في جدول بين LACP وPAgP وStatic EtherChannel.</li><li>اكتب خمسة أسباب محتملة لعدم انضمام منفذ إلى EtherChannel.</li><li>أرفق لقطات أو مخرجات أوامر التحقق من المعمل، مع شرح مختصر لما تعنيه.</li></ol>
+ <h3>Checklist للمدرّس</h3>
+ <ul><li>☐ الطالب يشرح خطر Layer 2 Loop بكلامه.</li><li>☐ الطالب يقرأ مخرجات STP ويحدد Root Bridge وأدوار المنافذ.</li><li>☐ الطالب يشرح متى يمكن أن ينشط المسار الاحتياطي.</li><li>☐ الطالب يكوّن EtherChannel باستخدام LACP على محاكاة.</li><li>☐ الطالب يتحقق من الحالة بدل الاكتفاء بكتابة الأوامر.</li><li>☐ الطالب يلتزم بتغيير إعدادات المعمل فقط ويعيدها بعد التجربة.</li></ul>
+ <h3>مراجع مقترحة للمراجعة</h3>
+ <ul><li>Cisco Networking Academy — مواد switching وEtherChannel ضمن مسارات الشبكات.</li><li>Cisco IOS / Catalyst Configuration Guides — أوامر STP وLACP الخاصة بالموديل المستخدم.</li><li>IEEE 802.1D / 802.1w (RSTP) وIEEE 802.1AX (Link Aggregation).</li></ul>
+ <p class="small">ملاحظة تعليمية: تفاصيل الأوامر والخصائص قد تختلف حسب نوع السويتش وإصدار البرنامج. راجع دليل الجهاز المستخدم في المعمل.</p>
+ <div class="no-print" style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><button class="action" onclick="window.print()">طباعة / حفظ كـ PDF</button><button class="action" style="background:#203657" onclick="window.scrollTo({top:0,behavior:'smooth'})">الرجوع للأعلى ↑</button></div>
+</section>
+</main>
+<footer><strong>Sunshine T Academy</strong><br>بنحوّل الفضول إلى مهارة، والمهارة إلى مستقبل.<br><span class="small" style="color:#afc3e6">Networking Track • Lessons 11 & 12 • Learning material</span></footer>
+<script>
+function toggleAnswer(id){const el=document.getElementById(id);el.classList.toggle('show');}
+</script>
+</body>
+</html>
